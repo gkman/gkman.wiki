@@ -1,0 +1,1 @@
+- [Limit region access](https://aws.amazon.com/blogs/security/easier-way-to-control-access-to-aws-regions-using-iam-policies/)
