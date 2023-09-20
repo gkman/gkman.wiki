@@ -1,1 +1,7 @@
-tbd
+- [Apps replace service accounts](https://josh-ops.com/posts/github-apps/#:~:text=A%20GitHub%20App%20acts%20on,user%20accounts%20and%20GitHub%20Actions)
+- Actions
+  - https://github.com/marketplace/actions/slack-send
+  - https://github.blog/2022-05-09-supercharging-github-actions-with-job-summaries/
+- Others
+  - https://github.com/marketplace/actions/slack-notify
+  - https://github.com/marketplace/actions/git-version
