@@ -39,4 +39,3 @@ https://aws.amazon.com/blogs/aws/new-replicate-existing-objects-with-amazon-s3-b
     - static analysis tool that scans Terraform code for security issues.
     - It provides users with policy-as-code capabilities and supports multiple cloud providers.
   - [tfsec](https://aquasecurity.github.io/tfsec/v1.28.4/)
-
